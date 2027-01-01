@@ -5,9 +5,11 @@ package com.example.AIService.Controller;
 import com.example.AIService.DTO.ChatRequest;
 import com.example.AIService.DTO.ChatResponse;
 import com.example.AIService.Service.GeminiService;
+import org.springframework.web.bind.annotation.CrossOrigin;
 
 import org.springframework.web.bind.annotation.*;
 
+@CrossOrigin(origins = "http://localhost:5173")
 @RestController
 @RequestMapping("/ai")
 public class AIController {
